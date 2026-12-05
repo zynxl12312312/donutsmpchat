@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "chatgiveaway",
+  "version": "1.0.0",
+  "name": "Chat Giveaway",
+  "description": "TikTok LIVE chat giveaways with an on-screen widget.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.chatgiveaway.ChatGiveaway"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
